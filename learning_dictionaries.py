@@ -1,0 +1,67 @@
+# Sorting a dictionary using keys
+students = {"c": 100, "b": 78, "d": 92, "a": 94}
+sorted_keys = (sorted(students))
+sorted_students = {}
+for key in sorted_keys:
+    sorted_students[key] = students.get(key)
+print(sorted_students)
+
+# Getting the maximum value and minimum values
+
+max_value = 0
+min_value = students["c"]
+
+for value in students.values():
+    if value > max_value:
+        max_value = value
+    if value < min_value:
+        min_value = value
+print(max_value)
+print(min_value)
+
+# Getting the maximum value and minimum values (Corrected version)
+values = list(students.values())
+
+max_value = values[0]
+min_value = values[0]
+
+for value in values:
+    if value > max_value:
+        max_value = value
+    if value < min_value:
+        min_value = value
+
+print(max_value)
+print(min_value)
+
+# Check if a dictionary is empty
+if len(students) == 0:
+    print("Dictionary is empty")
+else:
+    print("Dictionary is not empty")
+
+# Combine Two Dictionaries by Adding Values
+
+d1 = {'a': 100, 'b': 200, 'c':300}
+d2 = {'a': 300, 'b': 200, 'd':400}
+
+common_keys = {}
+unique_keys = {}
+d3 ={}
+for i in d1:
+    if i in d2:
+        common_keys[i] = d1[i] + d2[i]
+print(common_keys)
+for i in d1:
+    if i not in d2:
+        unique_keys[i] = d1.get(i)
+
+for i in d2:
+    if i not in d1:
+        unique_keys[i] = d2.get(i)
+print(unique_keys)
+
+d3.update(common_keys)
+d3.update(unique_keys)
+
+print(d3)
