@@ -80,3 +80,25 @@ sorted_d1 ={}
 for i in range (len(d1keys)):
     sorted_d1[d1keys[i]] = sorted_d1values[i]
 print(sorted_d1)
+
+# Sorting a dictionary by values
+items = []
+
+for i in d1:
+    items.append([i, d1[i]])
+
+print(items)
+
+for i in range(len(items)):
+    for j in range(i + 1, len(items)):
+        if items[i][1] < items[j][1]:
+            items[i], items[j] = items[j], items[i]
+
+print(items)
+sorted_d1 = {}
+
+for item in items:
+    sorted_d1[item[0]] = item[1]
+
+print(sorted_d1)
+
