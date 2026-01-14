@@ -101,3 +101,27 @@ for item in items:
 
 print(sorted_d1)
 
+# Create Dictionary with Keys 'x', 'y', 'z' and List Values
+lvd ={}
+x_values = []
+y_values = []
+z_values = []
+for i in range(11,21):
+    x_values.append(i)
+print(x_values)
+
+for i in range(21,31):
+    y_values.append(i)
+print(y_values)
+
+for i in range(31,41):
+    z_values.append(i)
+print(z_values)
+
+lvd["x"] = x_values
+lvd["y"] = y_values
+lvd["z"] = z_values
+
+print(lvd)
+
+print(lvd["x"][4])
