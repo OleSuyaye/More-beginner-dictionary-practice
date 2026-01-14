@@ -65,3 +65,18 @@ d3.update(common_keys)
 d3.update(unique_keys)
 
 print(d3)
+
+# Assigning values by sorting in a dictionary
+d1 = {'a': 100, 'b': 200, 'c':300}
+
+d1values = list(d1.values())
+
+sorted_d1values = (sorted(d1values, reverse = True))
+d1keys = list(d1.keys())
+print(d1keys)
+
+sorted_d1 ={}
+
+for i in range (len(d1keys)):
+    sorted_d1[d1keys[i]] = sorted_d1values[i]
+print(sorted_d1)
